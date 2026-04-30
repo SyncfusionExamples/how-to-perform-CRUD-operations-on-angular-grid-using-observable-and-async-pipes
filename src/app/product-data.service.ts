@@ -1,11 +1,10 @@
 import { Injectable } from '@angular/core';
-import { InMemoryDbService } from 'angular-in-memory-web-api';
 import { ProductModel } from './product-model';
 
 @Injectable({
   providedIn: 'root'
 })
-export class ProductDataService implements InMemoryDbService {
+export class ProductDataService {
 
   constructor() { }
    createDb(){
